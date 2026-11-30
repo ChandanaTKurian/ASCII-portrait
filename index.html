@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Living ASCII Portrait</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>LIVING ASCII PORTRAIT</h1>
+
+        <p class="subtitle">
+            Transform your photographs into living digital art.
+        </p>
+
+        <div class="upload-area">
+
+            <label for="imageUpload">
+                SELECT YOUR PORTRAIT
+            </label>
+
+            <input type="file"
+                   id="imageUpload"
+                   accept="image/*">
+
+        </div>
+
+        <div class="portrait-container">
+
+            <canvas id="asciiCanvas"></canvas>
+
+        </div>
+
+        <div class="controls">
+
+            <button id="animateBtn">PAUSE ANIMATION</button>
+
+            <button id="resetBtn">RESET</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

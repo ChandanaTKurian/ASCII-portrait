@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #050505;
+  color: #e8e8e8;
+  font-family: 'Courier New', Courier, monospace;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  letter-spacing: 4px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #888888;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.upload-area {
+  margin: 4px 0;
+}
+
+.upload-area input[type="file"] {
+  display: none;
+}
+
+.upload-area label,
+.controls button {
+  display: inline-block;
+  background-color: #0f0f0f;
+  color: #ffffff;
+  border: 1px solid #444444;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-area label:hover,
+.controls button:hover {
+  background-color: #ffffff;
+  color: #050505;
+  border-color: #ffffff;
+}
+
+.portrait-container {
+  width: 100%;
+  min-height: 460px;
+  max-height: 68vh;
+  border: 1px solid #222222;
+  background-color: #080808;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.controls button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
